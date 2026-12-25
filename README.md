@@ -6,7 +6,7 @@
 
 *Connecting wireless connectivity, RF sensing, and intelligent edge systems.*
 
-[![Personal website](https://img.shields.io/badge/Personal_Website-17365D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://majid-moradikia.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/majid-moradikia) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=aYC6kh8AAAAJ)
+[![Personal website](https://img.shields.io/badge/Personal_Website-17365D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.majidmoradikia.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/majid-moradikia) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=aYC6kh8AAAAJ)
 
 </div>
 
@@ -42,14 +42,14 @@ I develop measurement-driven methods for intelligent connectivity and sensing, f
 
 My research covers intelligent wireless communications, physical-layer optimization, radar sensing and computational imaging, and data-driven radio systems.
 
-- [Full publication list](https://majid-moradikia.netlify.app/publications) — publications and research portfolio
+- [Full publication list](https://www.majidmoradikia.com/publications) — publications and research portfolio
 - [Google Scholar](https://scholar.google.com/citations?user=aYC6kh8AAAAJ) — scholarly articles and citations
-- [Research overview](https://majid-moradikia.netlify.app/) — background, research directions, and CV
+- [Research overview](https://www.majidmoradikia.com/) — background, research directions, and CV
 
 I welcome research collaboration at the intersection of **wireless systems, RF sensing, signal processing, and AI/ML**.
 
 <div align="center">
 
-[Connect on LinkedIn](https://www.linkedin.com/in/majid-moradikia) · [Visit my website](https://majid-moradikia.netlify.app/)
+[Connect on LinkedIn](https://www.linkedin.com/in/majid-moradikia) · [Visit my website](https://www.majidmoradikia.com/)
 
 </div>
